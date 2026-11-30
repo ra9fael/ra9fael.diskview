@@ -94,7 +94,7 @@ def verify_package(folder):
         actual = json.loads(archive.read('plugin.json').decode('utf-8-sig'))
         if actual != expected:
             raise ValueError('Packaged manifest differs from QML source')
-        for name in (actual['runtime']['program'], 'DiskViewQmlApp.dll', actual['icon'],
+        for name in (actual['runtime']['program'], 'DiskViewQmlApp.dll', actual['icon'], 'README.md',
                      'qml/QtQuick/Controls/qmldir', 'qml/QtQuick/Controls/qtquickcontrols2plugin.dll',
                      'qml/QtQuick/Controls/plugins.qmltypes'):
             if not archive.read(name):

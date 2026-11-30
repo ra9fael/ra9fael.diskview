@@ -16,8 +16,8 @@ Qt6QuickControls2.dll's resources and is reached through a qmldir that is not
 on disk. So the package ships exactly those three files (about 42 KB) and
 nothing else Qt-related.
 
-The archive holds: plugin.json, the program, the app DLL, the icon, and the
-three Controls files. Well under WinShun's 256 MB limit.
+The archive holds: plugin.json, the program, the app DLL, the icon, the READMEs
+and LICENSE, and the three Controls files. Well under WinShun's 256 MB limit.
 
 Standard library only.
 """
@@ -91,6 +91,11 @@ def main() -> int:
                 shutil.copy2(source, staging / name)
         license_path = APP / "resources" / "fonts" / "Phosphor-LICENSE.txt"
         shutil.copy2(license_path, staging / "Phosphor-LICENSE.txt")
+        for name in ("README.md", "README.en.md", "LICENSE"):
+            source = ROOT / name
+            if not source.is_file():
+                return fail(f"{name} not found in the repository root")
+            shutil.copy2(source, staging / name)
         target_dir = staging / "qml" / "QtQuick" / "Controls"
         target_dir.mkdir(parents=True)
         for name in CONTROLS_FILES:

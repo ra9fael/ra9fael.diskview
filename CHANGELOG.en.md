@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.3.19] - 2026-12-01
+
+### Added
+- Plugin-library entry: the manifest declares `minWinShun` 0.23.0, the first host that accepts administrator rights together with the host's Qt.
+- The package ships `README.md`, `README.en.md` and `LICENSE`, so the plugin library shows what the plugin does, which permissions it needs and how it is built.
+- The manifest description is bilingual.
+
+### Notes
+- The window, scanning and file operations are unchanged; the 0.3.18 package stays as published.
+
 ## [0.3.18] - 2026-11-18
 
 ### Fixed
