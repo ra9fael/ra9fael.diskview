@@ -4,6 +4,8 @@
 
 Win顺 的 QML 磁盘占用分析插件。用方块图或圆盘查看空间分布，悬停辨认完整路径，单击固定详情，双击进入目录。NTFS 整盘支持按需授权的快速扫描，其他路径使用普通扫描。树按占用降序，文件列表可独立排序；右键支持路径、文件和删除操作。输入查询本身不会扫描。
 
+![磁盘透视窗口](https://github.com/user-attachments/assets/39a80b30-08e5-4b33-8fcb-d66d380f78ed)
+
 ## 安装和更新
 
 1. Win顺 → 设置 → 插件 → 插件库，安装「磁盘透视 · QML」；也可以从仓库 Release 取得 **ra9fael.diskview.qml-0.3.19.wsplugin**，用旁边的 .sha256 与 PowerShell 的 Get-FileHash 命令核对。

@@ -4,6 +4,8 @@
 
 A QML disk-space viewer for WinShun. Explore a treemap or sunburst, hover for full paths, click to keep selection details, and double-click folders to navigate. The tree stays size-descending while the file list sorts independently. Right-click provides path, file, Explorer, properties, Recycle Bin, and permanent-delete actions. Whole fixed NTFS drives offer an optional elevated fast scanner; other paths use standard enumeration. Typing a query never starts a scan.
 
+![Disk View window](https://github.com/user-attachments/assets/39a80b30-08e5-4b33-8fcb-d66d380f78ed)
+
 ## Install and update
 
 Obtain **ra9fael.diskview.qml-0.3.19.wsplugin** from the repository release, or install "Disk View · QML" from WinShun's plugin library under Settings → Plugins → Library. Verify the adjacent .sha256 with PowerShell's Get-FileHash if desired. For an archive, open Settings → Plugins → Installed → Add plugin → Archive. Enable the plugin and review its permissions. Installing the same id updates it after the host's replacement prompt and preserves the plugin data directory.
